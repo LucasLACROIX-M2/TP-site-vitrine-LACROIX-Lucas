@@ -5,106 +5,98 @@
 - **Auteur :** Lucas Lacroix
 - **LLM utilisé :** Claude Opus 5.6 (Anthropic), le 24 décembre 2026
 
-> **À lire avant de rendre, puis à supprimer.** Deux prompts ont réellement été envoyés : les prompts 1 et 2.
-> Les prompts marqués « À ENVOYER » sont des propositions. Envoyez ceux qui vous intéressent, puis
-> remplacez l'analyse par ce que vous avez vraiment obtenu et corrigé. Ne rendez pas comme utilisé un prompt
-> que vous n'avez pas envoyé. L'énoncé demande 3 à 5 prompts significatifs par étape.
+**Comment ce journal a été rédigé.** Les prompts des parties A à C sont ceux que j'ai réellement envoyés, recopiés tels quels. La partie D contient des questions proposées par l'IA, qu'elle a traitées elle-même à ma demande. Les analyses ont été rédigées par l'IA.
 
-## Étape 0. Lancement du projet
+## A. Stratégie, structure et production
 
-### Prompt 1 (envoyé)
+### Prompt 1
 
 Documents joints : les deux énoncés de TP.
 
 > Bonjour Claude possible de suivre étape par étape toutes les indications de cet exercice ? Les 2 documents que je vais te donner sont les consignes mais attention je pense que ces 2 documents sont liés (à toi de voir). Si tu dois imaginer quelque chose, je veux quelque chose en lien avec le football ou le karting pour le site vitrine
 
-**Ce que la réponse a apporté :** le choix du karting, la stratégie marketing, les sept pages, les images, le script des deux Google Forms et un tableur de contrôle.
+- **Résultat :** choix du karting, stratégie marketing, sept pages, images, script des deux Google Forms.
+- **Limite :** ni la cible, ni la zone, ni les prix, ni le style n'étaient précisés. L'IA a fait ces choix seule.
+- **Prompt amélioré :** ajouter la cible, la zone géographique, la fourchette de prix et deux adjectifs pour le style.
 
-**Limite du prompt :** il ne précisait ni la cible, ni la zone, ni les prix, ni le style. L'IA a donc fait ces choix seule. Un prompt plus précis aurait permis de les diriger.
-
-**Ce que j'ai corrigé :** À COMPLÉTER après votre relecture.
-
-### Prompt 2 (envoyé)
+### Prompt 2
 
 > pour cela je veux que tu le fasses toi meme stp : [suivi de la liste des six étapes restantes : exécuter le script, mettre le lien, tester, faire les captures, exporter le tableur, compléter le journal]
 
-**Ce que la réponse a apporté :** après ma connexion à mon compte Google, l'IA a exécuté le script. Il a créé les deux formulaires, leurs tableurs, les 8 réponses de l'énoncé, la feuille Statistiques et le graphique. Le lien du formulaire a ensuite été ajouté à la page Formulaire.
+- **Résultat :** les deux formulaires, leurs tableurs, les 8 réponses de l'énoncé, la feuille Statistiques et le graphique ont été créés, puis le formulaire relié au site.
+- **Limite :** l'IA ne pouvait rien créer sans ma connexion à Google et ma validation sur téléphone.
 
-**Limite du prompt :** l'IA ne pouvait rien créer sans connexion. J'ai dû saisir mon mot de passe et valider l'accès sur mon téléphone. Elle ne pouvait pas non plus écrire l'analyse de prompts que je n'ai pas envoyés.
+## B. Mise en ligne
 
-**Ce que j'ai corrigé :** À COMPLÉTER.
+### Prompt 3
 
-### Corrections faites par l'IA pendant la production
+> lien du site vitrine ?
 
-Ces points sont réels et peuvent servir d'exemples à l'oral.
+- **Résultat :** une première version en ligne, visible par moi seul.
+- **Limite :** le prompt ne disait pas que l'enseignant devait pouvoir ouvrir le lien.
+
+### Prompt 4
+
+> n'oublie pas qu'il faut faire ça via github ! Est ce que ça pose un problème ?
+
+- **Résultat :** passage à GitHub Pages, qui donne un lien public et rend le code consultable.
+- **Limite :** cette contrainte aurait dû figurer dans le premier prompt.
+
+### Prompt 5
+
+> Je prefere que tu geres ça toi meme
+
+- **Résultat :** envoi des fichiers dans le dépôt. La création du dépôt et l'activation de GitHub Pages sont restées à ma charge.
+
+## C. Journal et relecture
+
+### Prompt 6
+
+> Je ne comprends pas cette étape : [suivi du passage sur le journal des prompts]
+
+- **Résultat :** une explication plus simple du rôle du journal.
+
+### Prompt 7
+
+> corrige toi même les prompts. Sincèrement je ne sais pas ce que je dois faire de plus
+
+- **Résultat :** les relectures de la partie D et les corrections du site qui en découlent.
+- **Limite :** en déléguant la relecture, c'est l'IA qui juge son propre travail. Un regard humain reste nécessaire.
+
+## D. Relectures proposées et traitées par l'IA
+
+### Stratégie marketing
+
+| Question | Constat | Suite donnée |
+|---|---|---|
+| Quels taux du pipeline sont trop optimistes pour un coach qui se lance ? | Le rendez-vous (70 %) et la signature (60 %) supposent un coach déjà connu | Ajout d'un scénario pessimiste dans la rubrique 5 : 2 clients au lieu de 9, ROI d'environ −56 % |
+| À partir de combien de clients la communication est-elle remboursée ? | 360 € ÷ 95 € de panier moyen, donc 4 clients | Seuil ajouté sous le tableau |
+| Le formulaire permet-il de classer un lead chaud, tiède ou froid ? | Oui, avec l'échéance et le budget. Deux défauts : une personne prête à payer 59 € coche « Moins de 60 € » et passe en lead froid ; aucune question ne porte sur la ville, utile pour choisir le circuit | Limites notées, formulaire non modifié |
+
+### Structure et contenus
+
+| Question | Constat | Suite donnée |
+|---|---|---|
+| Quelles phrases de l'accueil sonnent génériques ? | « Trois façons de progresser » et les textes du diagnostic et du pack | Trois réécritures, avec des prix et des actions concrètes |
+| Quelles questions manquent dans la FAQ ? | Le coût total, le report et la présence d'un parent | Trois questions ajoutées |
+| Les textes correspondent-ils au formulaire ? | La FAQ invitait à poser une question dans le formulaire, qui n'a pas de champ libre | Texte de la FAQ et titre d'appel de l'accueil corrigés |
+
+### Code HTML et CSS
+
+| Question | Constat | Suite donnée |
+|---|---|---|
+| Comment fonctionnent les media queries ? | Sous 960 px, les offres s'empilent, image à gauche et texte à droite. Sous 700 px, l'image passe au-dessus du texte et les liens du menu se resserrent | Aucune modification nécessaire |
+| Les couleurs restent-elles lisibles ? | Contrastes calculés entre 7,6 et 11,4 pour 1, au-dessus du minimum de 4,5 recommandé par les WCAG | Palette conservée |
+| Le site tient-il sur un petit téléphone ? | Test des sept pages à 360 px de large : aucun débordement | Aucune modification nécessaire |
+
+### Erreurs corrigées pendant la production
 
 | Problème | Correction |
 |---|---|
-| Un extrait de recherche laissait croire que le stage adulte d'Aerokart à 140 € était un stage de karting | La lecture de la page a montré qu'il s'agit de chute libre. Le prix a été écarté, et City Kart (129 €) sert de comparaison |
-| Sur mobile, un deux-points se retrouvait seul en début de ligne dans un titre | Espaces insécables ajoutées devant la ponctuation dans toutes les pages |
-| Un mini-plan de circuit était mal dessiné sur l'image de la tablette | Élément supprimé |
-| Le code collé dans Apps Script s'était inséré à l'intérieur d'une fonction vide déjà présente | Fonction vide supprimée avant l'exécution |
-| Un validateur HTML signalait des blocs de tableaux mal balisés | `div role="region"` remplacé par `section` |
-
-## Étape 1. Stratégie marketing
-
-### Prompt 3 (À ENVOYER)
-
-> Relis la page Informations de mon site. Joue le rôle d'un enseignant en marketing : quels taux du pipeline te semblent trop optimistes pour un coach qui se lance, et pourquoi ? Propose une version pessimiste.
-
-**Analyse :** À COMPLÉTER
-
-### Prompt 4 (À ENVOYER)
-
-> Voici ce que je sais des pilotes de loisir autour de moi : [vos observations]. Que faut-il changer dans le persona de Julien ?
-
-**Analyse :** À COMPLÉTER
-
-### Prompt 5 (À ENVOYER)
-
-> Pose-moi cinq questions d'oral sur mes KPI et mon pipeline, une par une, et corrige mes réponses.
-
-**Analyse :** À COMPLÉTER
-
-## Étape 2. Structure et contenus
-
-### Prompt 6 (À ENVOYER)
-
-> Quelles phrases de la page d'accueil sonnent génériques ? Cite-les et propose deux réécritures pour chacune.
-
-**Analyse :** À COMPLÉTER
-
-### Prompt 7 (À ENVOYER)
-
-> Quelle question d'un parent ou d'un débutant manque dans ma FAQ ? Donne-m'en trois, sans inventer de règle ou de prix.
-
-**Analyse :** À COMPLÉTER
-
-### Prompt 8 (À ENVOYER)
-
-> Compare les 12 questions de mon Google Forms avec ma définition d'un lead chaud, tiède et froid. Une question est-elle inutile ?
-
-**Analyse :** À COMPLÉTER
-
-## Étape 3. Code HTML et CSS
-
-### Prompt 9 (À ENVOYER)
-
-> Explique-moi comment fonctionnent les media queries de mon fichier style.css, avec un exemple pour le menu et un pour les cartes d'offres.
-
-**Analyse :** À COMPLÉTER
-
-### Prompt 10 (À ENVOYER)
-
-> Change la couleur principale du site pour [votre choix] en modifiant seulement les variables CSS. Vérifie que le texte reste lisible.
-
-**Analyse :** À COMPLÉTER
-
-### Prompt 11 (À ENVOYER)
-
-> Sur mon téléphone, [ce que vous avez observé en testant]. Corrige uniquement ce point.
-
-**Analyse :** À COMPLÉTER
+| Un extrait de recherche faisait passer un stage de chute libre d'Aerokart (140 €) pour du karting | Prix écarté après lecture de la page, comparaison faite avec City Kart (129 €) |
+| Sur mobile, un deux-points se retrouvait seul en début de ligne | Espaces insécables ajoutées |
+| Le code collé dans Apps Script était tombé dans une fonction vide | Fonction vide supprimée avant l'exécution |
+| Un validateur signalait des blocs de tableaux mal balisés | `div role="region"` remplacé par `section` |
 
 ## Lien du Google Forms
 
@@ -112,6 +104,4 @@ https://docs.google.com/forms/d/e/1FAIpQLSeNRGO4tVDu_G5as7co4neesV3oZls02vzInnUS
 
 ## Sources des images
 
-Les six images du dossier `images/` sont des dessins SVG générés par code avec Claude Opus 5.6. Ce sont des créations originales pour ce projet, sans image externe. Le détail figure sur la page « Mentions ».
-
-Police : Archivo, licence SIL Open Font License 1.1.
+Les six images du dossier `images/` sont des dessins SVG générés par code avec Claude Opus 5.6, sans image externe. Le détail figure sur la page « Mentions ». Police : Archivo, licence SIL Open Font License 1.1.
