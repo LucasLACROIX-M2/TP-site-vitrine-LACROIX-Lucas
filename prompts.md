@@ -3,107 +3,163 @@
 - **Projet :** Premier Virage, site vitrine de coaching karting (fictif)
 - **Cours :** M2 STAPS, Communication digitale
 - **Auteur :** Lucas Lacroix
-- **LLM utilisé :** Claude Opus 5.6 (Anthropic), le 24 décembre 2026
+- **LLM utilisé à toutes les étapes :** Claude Opus 5.6 (Anthropic), les 24 et 25 décembre 2026
 
-**Comment ce journal a été rédigé.** Les prompts des parties A à C sont ceux que j'ai réellement envoyés, recopiés tels quels. La partie D contient des questions proposées par l'IA, qu'elle a traitées elle-même à ma demande. Les analyses ont été rédigées par l'IA.
+## Comment lire ce journal
 
-## A. Stratégie, structure et production
+Mes messages de départ étaient courts et peu précis. Les prompts ci-dessous en sont des **versions reformulées après coup**, avec l'aide de l'IA : contexte, demande, format et contraintes. Ils montrent comment j'aurais dû formuler chaque demande.
 
-### Prompt 1
+Les résultats décrits viennent des échanges d'origine, pas d'un nouvel envoi des prompts reformulés. La ligne « Origine » renvoie à mes messages réels, recopiés en annexe (M1 à M9), ou signale une question proposée par l'IA. Les analyses ont été rédigées avec l'IA.
 
-Documents joints : les deux énoncés de TP.
+## Étape 1. Stratégie marketing
 
-> Bonjour Claude possible de suivre étape par étape toutes les indications de cet exercice ? Les 2 documents que je vais te donner sont les consignes mais attention je pense que ces 2 documents sont liés (à toi de voir). Si tu dois imaginer quelque chose, je veux quelque chose en lien avec le football ou le karting pour le site vitrine
+### Prompt 1.1 : choisir le projet et la cible
 
-- **Résultat :** choix du karting, stratégie marketing, sept pages, images, script des deux Google Forms.
-- **Limite :** ni la cible, ni la zone, ni les prix, ni le style n'étaient précisés. L'IA a fait ces choix seule.
-- **Prompt amélioré :** ajouter la cible, la zone géographique, la fourchette de prix et deux adjectifs pour le style.
+> Je suis en M2 STAPS et je dois créer un site vitrine fictif lié au karting. Propose une activité crédible dans le Val-d'Oise, sa proposition de valeur en une phrase et deux personas détaillés (âge, métier, pratique, besoins, freins, canaux). Présente les personas dans un tableau.
 
-### Prompt 2
+- **Origine :** M1.
+- **Apport :** le concept de coaching en kart de location, et deux profils, Julien (29 ans) et Sophie (45 ans).
+- **Correction ou limite :** mon message laissait le choix entre football et karting, sans cible ni zone. L'IA a choisi seule, et les personas restent des hypothèses.
 
-> pour cela je veux que tu le fasses toi meme stp : [suivi de la liste des six étapes restantes : exécuter le script, mettre le lien, tester, faire les captures, exporter le tableur, compléter le journal]
+### Prompt 1.2 : construire le pipeline et les KPI
 
-- **Résultat :** les deux formulaires, leurs tableurs, les 8 réponses de l'énoncé, la feuille Statistiques et le graphique ont été créés, puis le formulaire relié au site.
-- **Limite :** l'IA ne pouvait rien créer sans ma connexion à Google et ma validation sur téléphone.
+> À partir de ces personas, construis un pipeline en six étapes, du visiteur au client fidèle, avec un taux estimé et justifié à chaque étape. Ajoute 5 à 8 KPI avec leur formule, une cible à trois mois et l'action à mener si la cible n'est pas atteinte.
 
-## B. Mise en ligne
+- **Origine :** M1.
+- **Apport :** un parcours chiffré de 400 visiteurs à 3 clients par mois, et huit KPI reliés à une décision.
+- **Correction ou limite :** les taux sont des hypothèses, pas des données observées. La page Informations le précise.
 
-### Prompt 3
+### Prompt 1.3 : tester la solidité des chiffres
 
-> lien du site vitrine ?
+> Joue le rôle d'un enseignant en marketing. Quels taux de mon pipeline sont trop optimistes pour un coach qui se lance, et pourquoi ? Refais le calcul avec un scénario pessimiste et indique le nombre de clients nécessaire pour rembourser 360 € de publicité et de communication.
 
-- **Résultat :** une première version en ligne, visible par moi seul.
-- **Limite :** le prompt ne disait pas que l'enseignant devait pouvoir ouvrir le lien.
+- **Origine :** question proposée par l'IA, traitée à ma demande (M7).
+- **Apport :** le rendez-vous (70 %) et la signature (60 %) sont les taux les plus fragiles. Dans le scénario pessimiste, on passe de 9 à 2 clients et le ROI tombe à environ −56 %.
+- **Correction :** scénario et seuil de quatre clients ajoutés à la rubrique 5.
 
-### Prompt 4
+## Étape 2. Structure et contenus
 
-> n'oublie pas qu'il faut faire ça via github ! Est ce que ça pose un problème ?
+### Prompt 2.1 : définir les pages
 
-- **Résultat :** passage à GitHub Pages, qui donne un lien public et rend le code consultable.
-- **Limite :** cette contrainte aurait dû figurer dans le premier prompt.
+> Propose l'arborescence d'un site vitrine d'au moins six pages, dont Accueil, Informations et Formulaire. Pour chaque page, donne son objectif, son contenu et son appel à l'action. Le menu doit être identique partout.
 
-### Prompt 5
+- **Origine :** M1.
+- **Apport :** sept pages : Accueil, Méthode, Offres, FAQ, Informations, Formulaire et Mentions.
+- **Correction ou limite :** le nombre de pages venait de l'énoncé joint, pas de mon message.
 
-> Je prefere que tu geres ça toi meme
+### Prompt 2.2 : améliorer les textes de l'accueil
 
-- **Résultat :** envoi des fichiers dans le dépôt. La création du dépôt et l'activation de GitHub Pages sont restées à ma charge.
+> Relis ma page d'accueil comme un client qui découvre le site. Cite les phrases trop générales, puis réécris-les avec un prix, une durée ou une action concrète. N'invente aucun chiffre absent du site.
 
-## C. Journal et relecture
+- **Origine :** question proposée par l'IA, traitée à ma demande (M7).
+- **Apport :** trois passages trop vagues repérés, dont le titre « Trois façons de progresser ».
+- **Correction :** le titre devient « Un coaching à 59, 99 ou 220 € », et les textes du diagnostic et du pack sont réécrits.
 
-### Prompt 6
+### Prompt 2.3 : compléter la FAQ
 
-> Je ne comprends pas cette étape : [suivi du passage sur le journal des prompts]
+> Quelles questions d'un débutant ou d'un parent manquent dans ma FAQ ? Propose-en trois, avec une réponse courte fondée uniquement sur les informations du site. Vérifie aussi que la FAQ correspond au formulaire.
 
-- **Résultat :** une explication plus simple du rôle du journal.
+- **Origine :** question proposée par l'IA, traitée à ma demande (M7).
+- **Apport :** le coût total, le report et la présence d'un parent.
+- **Correction :** trois réponses ajoutées. La FAQ invitait aussi à poser une question dans le formulaire, qui n'a pas de champ libre : ce texte a été corrigé.
 
-### Prompt 7
+## Étape 3. Code HTML et CSS
 
-> corrige toi même les prompts. Sincèrement je ne sais pas ce que je dois faire de plus
+### Prompt 3.1 : produire les pages
 
-- **Résultat :** les relectures de la partie D et les corrections du site qui en découlent.
-- **Limite :** en déléguant la relecture, c'est l'IA qui juge son propre travail. Un regard humain reste nécessaire.
+> Écris les sept pages en HTML5, un fichier par page, avec une seule feuille de style externe `css/style.css` et un dossier `images/`. N'utilise ni framework ni JavaScript. Chaque image doit avoir un texte alternatif.
 
-### Prompt 8
+- **Origine :** M1.
+- **Apport :** le site complet, qui s'ouvre en double-cliquant sur `index.html`.
+- **Correction :** un validateur HTML a signalé des blocs de tableaux mal balisés. `div role="region"` a été remplacé par `section`.
 
-> corrige le formulaire Premier Virage
+### Prompt 3.2 : vérifier l'affichage sur téléphone
 
-- **Résultat :** le seuil de budget passe de 60 à 59 €, le prix du diagnostic. La question sur la ville remplace celle sur le moyen d'être recontacté, pour rester à 12 questions. Le tableur de suivi et la page Informations ont été mis à jour.
-- **Limite :** le formulaire ne demande plus si la personne préfère un e-mail ou un appel.
+> Teste les sept pages à 360, 390, 800 et 1 280 px de large. Signale tout débordement, texte coupé ou image absente, corrige uniquement ces points et explique le rôle de chaque media query.
 
-## D. Relectures proposées et traitées par l'IA
+- **Origine :** question proposée par l'IA, traitée à ma demande (M7).
+- **Apport :** aucun débordement. Sous 960 px, les offres s'empilent ; sous 700 px, l'image passe au-dessus du texte et le menu se resserre.
+- **Correction :** sur mobile, un deux-points se retrouvait seul en début de ligne. Des espaces insécables ont été ajoutées.
 
-### Stratégie marketing
+### Prompt 3.3 : contrôler la lisibilité
 
-| Question | Constat | Suite donnée |
-|---|---|---|
-| Quels taux du pipeline sont trop optimistes pour un coach qui se lance ? | Le rendez-vous (70 %) et la signature (60 %) supposent un coach déjà connu | Ajout d'un scénario pessimiste dans la rubrique 5 : 2 clients au lieu de 9, ROI d'environ −56 % |
-| À partir de combien de clients la communication est-elle remboursée ? | 360 € ÷ 95 € de panier moyen, donc 4 clients | Seuil ajouté sous le tableau |
-| Le formulaire permet-il de classer un lead chaud, tiède ou froid ? | Oui, avec l'échéance et le budget. Deux défauts : une personne prête à payer 59 € cochait « Moins de 60 € » et passait en lead froid ; aucune question ne portait sur la ville, utile pour choisir le circuit | Corrigé (voir prompt 8) |
+> Calcule le contraste entre le texte et le fond pour les couleurs principales de ma feuille de style. Compare-le au minimum de 4,5 pour 1 des WCAG et propose une correction seulement si une couleur est insuffisante.
 
-### Structure et contenus
+- **Origine :** question proposée par l'IA, traitée à ma demande (M7).
+- **Apport :** des contrastes compris entre 7,6 et 11,4 pour 1.
+- **Correction :** aucune, la palette est conservée.
 
-| Question | Constat | Suite donnée |
-|---|---|---|
-| Quelles phrases de l'accueil sonnent génériques ? | « Trois façons de progresser » et les textes du diagnostic et du pack | Trois réécritures, avec des prix et des actions concrètes |
-| Quelles questions manquent dans la FAQ ? | Le coût total, le report et la présence d'un parent | Trois questions ajoutées |
-| Les textes correspondent-ils au formulaire ? | La FAQ invitait à poser une question dans le formulaire, qui n'a pas de champ libre | Texte de la FAQ et titre d'appel de l'accueil corrigés |
+## Étape 4. Google Forms et suivi des leads
 
-### Code HTML et CSS
+### Prompt 4.1 : créer le formulaire du site
 
-| Question | Constat | Suite donnée |
-|---|---|---|
-| Comment fonctionnent les media queries ? | Sous 960 px, les offres s'empilent, image à gauche et texte à droite. Sous 700 px, l'image passe au-dessus du texte et les liens du menu se resserrent | Aucune modification nécessaire |
-| Les couleurs restent-elles lisibles ? | Contrastes calculés entre 7,6 et 11,4 pour 1, au-dessus du minimum de 4,5 recommandé par les WCAG | Palette conservée |
-| Le site tient-il sur un petit téléphone ? | Test des sept pages à 360 px de large : aucun débordement | Aucune modification nécessaire |
+> Crée un Google Forms de 12 questions au maximum pour qualifier les demandes de coaching : contact, niveau, objectif, budget, échéance, origine et consentement. Relie-le à un Google Sheets, puis ajoute le lien dans la page Formulaire, dans un nouvel onglet.
 
-### Erreurs corrigées pendant la production
+- **Origine :** M1 et M2.
+- **Apport :** le formulaire, son tableur de suivi et une feuille KPI, créés par un script Google Apps Script.
+- **Correction ou limite :** le code collé était tombé dans une fonction vide, supprimée avant l'exécution. L'IA avait besoin de ma connexion à Google et de ma validation sur téléphone.
+
+### Prompt 4.2 : vérifier la cohérence avec les leads
+
+> Compare les questions du formulaire avec ma définition d'un lead chaud, tiède et froid. Une réponse peut-elle classer un client dans la mauvaise catégorie ? Manque-t-il une information pour proposer un circuit ?
+
+- **Origine :** question proposée par l'IA, traitée à ma demande (M7).
+- **Apport :** deux défauts. Une personne prête à payer 59 € cochait « Moins de 60 € » et devenait un lead froid. La ville n'était pas demandée.
+- **Correction :** faite avec le prompt suivant.
+
+### Prompt 4.3 : corriger le formulaire
+
+> Dans le formulaire Premier Virage, aligne le seuil de budget sur le prix du diagnostic (59 €) et ajoute une question sur la ville, sans dépasser 12 questions. Mets aussi à jour les formules du tableur et la page Informations.
+
+- **Origine :** M8.
+- **Apport :** le formulaire, le tableur et le site utilisent le même seuil.
+- **Correction ou limite :** la ville remplace la question sur le moyen d'être recontacté. Le formulaire ne demande donc plus si la personne préfère un e-mail ou un appel.
+
+## Étape 5. Mise en ligne
+
+### Prompt 5.1 : obtenir un lien
+
+> Mets le site en ligne et donne-moi un lien que mon enseignant pourra ouvrir sans compte. Indique-moi les étapes que je dois faire moi-même.
+
+- **Origine :** M3.
+- **Apport :** une première version en ligne.
+- **Correction ou limite :** mon message ne précisait pas qui devait ouvrir le lien. Cette version n'était visible que par moi.
+
+### Prompt 5.2 : publier avec GitHub
+
+> Publie le site avec GitHub Pages dans un nouveau dépôt, sans modifier mon dépôt TP3. Ajoute un fichier README avec le lien du site, celui du formulaire et celui du journal.
+
+- **Origine :** M4 et M5.
+- **Apport :** un lien public et un code consultable.
+- **Correction ou limite :** j'ai créé le dépôt et activé GitHub Pages moi-même, car l'IA n'y était pas autorisée. Cette contrainte aurait dû figurer dès le premier message.
+
+### Prompt 5.3 : contrôler avant le rendu
+
+> Ouvre le site, le formulaire et le tableur sans être connecté, comme le ferait mon enseignant. Compare ensuite le travail aux deux énoncés et liste ce qui manque et ce qui peut me faire perdre des points.
+
+- **Origine :** M6.
+- **Apport :** les liens s'ouvrent sans compte, et une liste des livrables manquants a été établie.
+- **Correction ou limite :** l'IA évalue ici son propre travail. Son estimation ne remplace pas une relecture humaine.
+
+## Vérification des informations
 
 | Problème | Correction |
 |---|---|
 | Un extrait de recherche faisait passer un stage de chute libre d'Aerokart (140 €) pour du karting | Prix écarté après lecture de la page, comparaison faite avec City Kart (129 €) |
-| Sur mobile, un deux-points se retrouvait seul en début de ligne | Espaces insécables ajoutées |
-| Le code collé dans Apps Script était tombé dans une fonction vide | Fonction vide supprimée avant l'exécution |
-| Un validateur signalait des blocs de tableaux mal balisés | `div role="region"` remplacé par `section` |
+
+## Annexe. Mes messages d'origine
+
+Extraits recopiés sans correction. Les passages entre crochets résument un texte long.
+
+- **M1 :** « Bonjour Claude possible de suivre étape par étape toutes les indications de cet exercice ? Les 2 documents que je vais te donner sont les consignes mais attention je pense que ces 2 documents sont liés (à toi de voir). Si tu dois imaginer quelque chose, je veux quelque chose en lien avec le football ou le karting pour le site vitrine »
+- **M2 :** « pour cela je veux que tu le fasses toi meme stp : [liste des six étapes restantes : script, lien, tests, captures, export, journal] »
+- **M3 :** « lien du site vitrine ? »
+- **M4 :** « n'oublie pas qu'il faut faire ça via github ! Est ce que ça pose un problème ? »
+- **M5 :** « [adresse de mon dépôt] Je prefere que tu geres ça toi meme »
+- **M6 :** « Je veux que tu me dises si une personne extérieure arrive bien à les ouvrir correctement (pour savoir si le prof va réussir à ouvrir) Ensuite je veux que tu me fasses un bilan de ce qui a été réalisé et des manquements (en tenant compte des consignes de base). N'hésite pas à me dire la ou je vais perdre des points [trois liens] »
+- **M7 :** « corrige toi même les prompts. Sincèrement je ne sais pas ce que je dois faire de plus »
+- **M8 :** « corrige le formulaire Premier Virage »
+- **M9 :** « reformule mieux les prompts pour qu'il demande des questions plus clairs et réponde à des vrais étapes » (demande à l'origine de cette version du journal)
 
 ## Lien du Google Forms
 
