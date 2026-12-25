@@ -21,7 +21,7 @@ Le site s'ouvre aussi sans connexion, en double-cliquant sur `index.html`.
 
 Mes messages de départ étaient courts et peu précis. Les prompts ci-dessous en sont des **versions reformulées après coup**, avec l'aide de l'IA : contexte, demande, format et contraintes. Ils montrent comment j'aurais dû formuler chaque demande.
 
-Les résultats décrits viennent des échanges d'origine, pas d'un nouvel envoi des prompts reformulés. La ligne « Origine » renvoie à mes messages réels, recopiés en annexe (M1 à M9), ou signale une question proposée par l'IA. Les analyses ont été rédigées avec l'IA.
+Les résultats décrits viennent des échanges d'origine, pas d'un nouvel envoi des prompts reformulés. La ligne « Origine » renvoie à mes messages réels, recopiés en annexe 2 (M1 à M8), ou signale une question proposée par l'IA. Les analyses ont été rédigées avec l'IA. L'annexe 1 regroupe tous les prompts à jour.
 
 ### Étape 1. Stratégie marketing
 
@@ -159,7 +159,81 @@ Les résultats décrits viennent des échanges d'origine, pas d'un nouvel envoi 
 |---|---|
 | Un extrait de recherche faisait passer un stage de chute libre d'Aerokart (140 €) pour du karting | Prix écarté après lecture de la page, comparaison faite avec City Kart (129 €) |
 
-### Annexe. Mes messages d'origine
+### Annexe 1. Les 15 prompts à jour
+
+Versions reformulées, regroupées par étape et prêtes à être réutilisées.
+
+#### Étape 1. Stratégie marketing
+
+**1.1 Choisir le projet et la cible**
+
+> Je suis en M2 STAPS et je dois créer un site vitrine fictif lié au karting. Propose une activité crédible dans le Val-d'Oise, sa proposition de valeur en une phrase et deux personas détaillés (âge, métier, pratique, besoins, freins, canaux). Présente les personas dans un tableau.
+
+**1.2 Construire le pipeline et les KPI**
+
+> À partir de ces personas, construis un pipeline en six étapes, du visiteur au client fidèle, avec un taux estimé et justifié à chaque étape. Ajoute 5 à 8 KPI avec leur formule, une cible à trois mois et l'action à mener si la cible n'est pas atteinte.
+
+**1.3 Tester la solidité des chiffres**
+
+> Joue le rôle d'un enseignant en marketing. Quels taux de mon pipeline sont trop optimistes pour un coach qui se lance, et pourquoi ? Refais le calcul avec un scénario pessimiste et indique le nombre de clients nécessaire pour rembourser 360 € de publicité et de communication.
+
+#### Étape 2. Structure et contenus
+
+**2.1 Définir les pages**
+
+> Propose l'arborescence d'un site vitrine d'au moins six pages, dont Accueil, Informations et Formulaire. Pour chaque page, donne son objectif, son contenu et son appel à l'action. Le menu doit être identique partout.
+
+**2.2 Améliorer les textes de l'accueil**
+
+> Relis ma page d'accueil comme un client qui découvre le site. Cite les phrases trop générales, puis réécris-les avec un prix, une durée ou une action concrète. N'invente aucun chiffre absent du site.
+
+**2.3 Compléter la FAQ**
+
+> Quelles questions d'un débutant ou d'un parent manquent dans ma FAQ ? Propose-en trois, avec une réponse courte fondée uniquement sur les informations du site. Vérifie aussi que la FAQ correspond au formulaire.
+
+#### Étape 3. Code HTML et CSS
+
+**3.1 Produire les pages**
+
+> Écris les sept pages en HTML5, un fichier par page, avec une seule feuille de style externe `css/style.css` et un dossier `images/`. N'utilise ni framework ni JavaScript. Chaque image doit avoir un texte alternatif.
+
+**3.2 Vérifier l'affichage sur téléphone**
+
+> Teste les sept pages à 360, 390, 800 et 1 280 px de large. Signale tout débordement, texte coupé ou image absente, corrige uniquement ces points et explique le rôle de chaque media query.
+
+**3.3 Contrôler la lisibilité**
+
+> Calcule le contraste entre le texte et le fond pour les couleurs principales de ma feuille de style. Compare-le au minimum de 4,5 pour 1 des WCAG et propose une correction seulement si une couleur est insuffisante.
+
+#### Étape 4. Google Forms et suivi des leads
+
+**4.1 Créer le formulaire du site**
+
+> Crée un Google Forms de 12 questions au maximum pour qualifier les demandes de coaching : contact, niveau, objectif, budget, échéance, origine et consentement. Relie-le à un Google Sheets, puis ajoute le lien dans la page Formulaire, dans un nouvel onglet.
+
+**4.2 Vérifier la cohérence avec les leads**
+
+> Compare les questions du formulaire avec ma définition d'un lead chaud, tiède et froid. Une réponse peut-elle classer un client dans la mauvaise catégorie ? Manque-t-il une information pour proposer un circuit ?
+
+**4.3 Corriger le formulaire**
+
+> Dans le formulaire Premier Virage, aligne le seuil de budget sur le prix du diagnostic (59 €) et ajoute une question sur la ville, sans dépasser 12 questions. Mets aussi à jour les formules du tableur et la page Informations.
+
+#### Étape 5. Mise en ligne
+
+**5.1 Obtenir un lien**
+
+> Mets le site en ligne et donne-moi un lien que mon enseignant pourra ouvrir sans compte. Indique-moi les étapes que je dois faire moi-même.
+
+**5.2 Publier avec GitHub**
+
+> Publie le site avec GitHub Pages dans un nouveau dépôt, sans modifier mon dépôt TP3. Ajoute un fichier README avec le lien du site, celui du formulaire et celui du journal.
+
+**5.3 Contrôler avant le rendu**
+
+> Ouvre le site, le formulaire et le tableur sans être connecté, comme le ferait mon enseignant. Compare ensuite le travail aux deux énoncés et liste ce qui manque et ce qui peut me faire perdre des points.
+
+### Annexe 2. Mes messages d'origine
 
 Extraits recopiés sans correction. Les passages entre crochets résument un texte long.
 
@@ -171,7 +245,6 @@ Extraits recopiés sans correction. Les passages entre crochets résument un tex
 - **M6 :** « Je veux que tu me dises si une personne extérieure arrive bien à les ouvrir correctement (pour savoir si le prof va réussir à ouvrir) Ensuite je veux que tu me fasses un bilan de ce qui a été réalisé et des manquements (en tenant compte des consignes de base). N'hésite pas à me dire la ou je vais perdre des points [trois liens] »
 - **M7 :** « corrige toi même les prompts. Sincèrement je ne sais pas ce que je dois faire de plus »
 - **M8 :** « corrige le formulaire Premier Virage »
-- **M9 :** « reformule mieux les prompts pour qu'il demande des questions plus clairs et réponde à des vrais étapes » (demande à l'origine de cette version du journal)
 
 ### Lien du Google Forms
 
