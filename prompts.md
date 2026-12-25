@@ -63,6 +63,13 @@ Documents joints : les deux énoncés de TP.
 - **Résultat :** les relectures de la partie D et les corrections du site qui en découlent.
 - **Limite :** en déléguant la relecture, c'est l'IA qui juge son propre travail. Un regard humain reste nécessaire.
 
+### Prompt 8
+
+> corrige le formulaire Premier Virage
+
+- **Résultat :** le seuil de budget passe de 60 à 59 €, le prix du diagnostic. La question sur la ville remplace celle sur le moyen d'être recontacté, pour rester à 12 questions. Le tableur de suivi et la page Informations ont été mis à jour.
+- **Limite :** le formulaire ne demande plus si la personne préfère un e-mail ou un appel.
+
 ## D. Relectures proposées et traitées par l'IA
 
 ### Stratégie marketing
@@ -71,7 +78,7 @@ Documents joints : les deux énoncés de TP.
 |---|---|---|
 | Quels taux du pipeline sont trop optimistes pour un coach qui se lance ? | Le rendez-vous (70 %) et la signature (60 %) supposent un coach déjà connu | Ajout d'un scénario pessimiste dans la rubrique 5 : 2 clients au lieu de 9, ROI d'environ −56 % |
 | À partir de combien de clients la communication est-elle remboursée ? | 360 € ÷ 95 € de panier moyen, donc 4 clients | Seuil ajouté sous le tableau |
-| Le formulaire permet-il de classer un lead chaud, tiède ou froid ? | Oui, avec l'échéance et le budget. Deux défauts : une personne prête à payer 59 € coche « Moins de 60 € » et passe en lead froid ; aucune question ne porte sur la ville, utile pour choisir le circuit | Limites notées, formulaire non modifié |
+| Le formulaire permet-il de classer un lead chaud, tiède ou froid ? | Oui, avec l'échéance et le budget. Deux défauts : une personne prête à payer 59 € cochait « Moins de 60 € » et passait en lead froid ; aucune question ne portait sur la ville, utile pour choisir le circuit | Corrigé (voir prompt 8) |
 
 ### Structure et contenus
 
