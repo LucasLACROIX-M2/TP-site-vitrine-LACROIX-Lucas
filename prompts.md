@@ -159,7 +159,6 @@ Extraits recopiés sans correction. Les passages entre crochets résument un tex
 - **M6 :** « Je veux que tu me dises si une personne extérieure arrive bien à les ouvrir correctement (pour savoir si le prof va réussir à ouvrir) Ensuite je veux que tu me fasses un bilan de ce qui a été réalisé et des manquements (en tenant compte des consignes de base). N'hésite pas à me dire la ou je vais perdre des points [trois liens] »
 - **M7 :** « corrige toi même les prompts. Sincèrement je ne sais pas ce que je dois faire de plus »
 - **M8 :** « corrige le formulaire Premier Virage »
-- **M9 :** « reformule mieux les prompts pour qu'il demande des questions plus clairs et réponde à des vrais étapes » (demande à l'origine de cette version du journal)
 
 ## Lien du Google Forms
 
